@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[oc]
+
+# Virtual environment
+.venv/
+
+# Data and trained artifacts (large, regenerable via README's Setup/Pipeline steps)
+data/*
+models/*
+!data/.gitkeep
+!models/.gitkeep
+
+# OS
+.DS_Store
